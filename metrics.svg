@@ -69,7 +69,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            1701 Commits
+                            1702 Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -321,14 +321,14 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="363.2358973496343" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="363.2358973496343" y="0" width="46.42210174121531" height="8" fill="#00B4AB"/>
-                    <rect mask="url(#languages-bar)" x="409.65799909084956" y="0" width="13.948795177327927" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="423.60679426817745" y="0" width="9.998758589165478" height="8" fill="#427819"/>
-                    <rect mask="url(#languages-bar)" x="433.60555285734296" y="0" width="7.326819015355043" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="440.932371872698" y="0" width="7.0323425545147495" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="447.96471442721275" y="0" width="6.938366570143087" height="8" fill="#7355dd"/>
-                    <rect mask="url(#languages-bar)" x="454.90308099735586" y="0" width="5.096919002644173" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="362.9466776189553" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="362.9466776189553" y="0" width="46.751405340396865" height="8" fill="#00B4AB"/>
+                    <rect mask="url(#languages-bar)" x="409.6980829593522" y="0" width="13.937688712317394" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="423.63577167166954" y="0" width="9.990797266269302" height="8" fill="#427819"/>
+                    <rect mask="url(#languages-bar)" x="433.6265689379389" y="0" width="7.320985173937342" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="440.94755411187623" y="0" width="7.026743184423579" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="447.97429729629977" y="0" width="6.932842026656578" height="8" fill="#7355dd"/>
+                    <rect mask="url(#languages-bar)" x="454.90713932295637" y="0" width="5.0928606770436655" height="8" fill="#3178c6"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -340,7 +340,7 @@
                                 Python
                             </div>
                             <small>
-                                <div>78.96%</div>
+                                <div>78.9%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -386,7 +386,7 @@
                                 Dart
                             </div>
                             <small>
-                                <div>10.09%</div>
+                                <div>10.16%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -621,7 +621,7 @@
             </section>
             <footer>
                 <span>These metrics include private contributions</span>
-                <span>Last updated 16 Dec 2026, 06:57:59 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
+                <span>Last updated 16 Dec 2026, 21:45:16 (timezone Asia/Kolkata) with lowlighter/metrics@3.34.0-beta</span>
             </footer>
         </div>
         <div xmlns="http://www.w3.org/1999/xhtml" id="metrics-end"></div>
